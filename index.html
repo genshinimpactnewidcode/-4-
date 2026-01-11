@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>หมายเลขโทรศัพท์ชนิด 4 หลัก</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        #numbers {
+            margin-top: 20px;
+            white-space: pre-wrap;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>หมายเลขโทรศัพท์ชนิด 4 หลักทั้งหมดภายในโรงเรียน</h2>
+
+<button onclick="showNumbers()">แสดงผล</button>
+
+<p id="count"></p>
+<div id="numbers"></div>
+
+<script>
+    function showNumbers() {
+        let output = "";
+        for (let i = 0; i < 10000; i++) {
+            let num = i.toString().padStart(4, '0');
+            output += num + "\n";
+        }
+
+        document.getElementById("count").innerText = "มีทั้งหมด 10,000 วิธี";
+        document.getElementById("numbers").innerText = output;
+    }
+</script>
+
+</body>
+</html>
